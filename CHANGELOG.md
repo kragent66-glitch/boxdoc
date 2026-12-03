@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format is based on 
 
 ## [Unreleased]
 
+## [0.1.4](https://github.com/Jesse-11/boxdoc/compare/v0.1.3...v0.1.4) - 2026-12-03
+
+### Fixed
+
+- *(tui)* Pin version in TUI snapshots and run tests in CI ([#37](https://github.com/Jesse-11/boxdoc/pull/37))
+
 ## [0.1.3](https://github.com/Jesse-11/boxdoc/compare/v0.1.2...v0.1.3) - 2026-12-02
 
 ### Other
